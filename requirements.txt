@@ -1,0 +1,10 @@
+chainlit
+langchain-core
+langchain-openai
+langchain-text-splitters
+langchain-community
+pypdf
+python-dotenv
+huggingface-hub
+sentence-transformers
+chromadb
